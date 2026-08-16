@@ -21,11 +21,9 @@ Welcome to my little corner of GitHub!
 
 ---
 
-### 🔥 Streak Stats
+### 🔥 Contribution Graph
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.vercel.app/?user=angleyanalbedo&theme=radical&hide_border=false" alt="angleyanalbedo's Streak"/>
-</div>
+![GitHub Contribution Graph](https://ghchart.rshah.org/angleyanalbedo)
 
 ---
 
@@ -47,7 +45,7 @@ Welcome to my little corner of GitHub!
   <a href="https://github.com/angleyanalbedo">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <!-- 你可以在这里添加更多社交链接，例如 Twitter、LinkedIn 等 -->
+  <!-- 你可以在这里添加更多社交链接 -->
 </div>
 
 ---
