@@ -13,10 +13,8 @@ I'm a passionate developer who loves coding and creating awesome things. Welcome
 
 ### 📊 GitHub Stats
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=angleyanalbedo&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=angleyanalbedo&layout=compact&langs_count=8&theme=radical"/>
-</div>
+![Anurag's GitHub stats](https://github-readme-stats.shion.dev/api?username=angleyanalbedo&show_icons=true&theme=radical&include_all_commits=true&count_private=true)
+![Top Langs](https://github-readme-stats.shion.dev/api/top-langs/?username=angleyanalbedo&layout=compact&langs_count=8&theme=radical)
 
 ---
 
@@ -34,9 +32,7 @@ I'm a passionate developer who loves coding and creating awesome things. Welcome
 
 ### 🔥 Streak Stats
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=angleyanalbedo&theme=radical&hide_border=false" alt="angleyanalbedo's Streak"/>
-</div>
+![GitHub Streak](https://github-readme-streak-stats.vercel.app/?user=angleyanalbedo&theme=radical&hide_border=false)
 
 ---
 
